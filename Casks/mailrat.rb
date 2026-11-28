@@ -1,6 +1,6 @@
 cask "mailrat" do
-  version "0.3.10"
-  sha256 "2c2f3ee15911301b29f78727fcaab37c23dcdfafc673953291d395c00d9cf8a2"
+  version "0.3.11"
+  sha256 "9c566c87bbd5cdb1e8b41058418153aef485bab1a4c7c60b6bad8f2157518715"
 
   url "https://github.com/rsubr/mailrat/releases/download/v#{version}/mailrat-macos-arm64.zip"
   name "mailrat"
